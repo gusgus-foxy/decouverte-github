@@ -11,5 +11,5 @@ Ce format n’est **pas une obligation**, mais il offre les **avantages** suivan
      - les rapports et
      - la documentation.
 - *Compatible* avec de nombreux éditeurs de texte et utilisable sur différentes plateformes.
-- *Facile à convertir* : peut être exporté en HTML, PDF, Word et d’autres formats.
+- *Facile à convertir* : pute être exporté en HTML, PDF, Word et d’autres formats.
 Petit némo Markdown [ici](https://www.markdownlang.com/fr/cheatsheet/)
