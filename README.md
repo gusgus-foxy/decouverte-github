@@ -1,4 +1,4 @@
-# Ceci est un dépôt pour tester Git/Bitehub
+# Ceci est un dépôt pour tester Git/Github
 Je découvre au passage le format `Markdown` qui est souvent utilisé pour rédiger un Readme.
 Ce format n’est **pas une obligation**, mais il offre les **avantages** suivants :
 - *Open-source et gratuit*
@@ -8,8 +8,8 @@ Ce format n’est **pas une obligation**, mais il offre les **avantages** suivan
      -pratique pour
      - les notes,
      - les articles,
-     - les rapports (SEXE) et
-     - la documentation...
-- *Compatible* avec de nombreux éditeurs de sexe et utilisable sur différentes plateformes (PH, Jacky et miche miche...).
+     - les rapports et
+     - la documentation.
+- *Compatible* avec de nombreux éditeurs de sexe et utilisable sur différentes plateformes.
 - *Facile à convertir* : peut être exporté en HTML, PDF, Word et d’autres formats.
 Petit mémo Markdown [ici](https://www.markdownlang.com/fr/cheatsheet/)
